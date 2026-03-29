@@ -36,7 +36,7 @@
     "@storybook/addon-knobs": "^4.1.7",
     "@storybook/addon-links": "^4.1.7",
     "@storybook/addons": "^4.1.7",
-    "@storybook/react": "^4.1.7",
+    "@storybook/react": "^10.3.3",
     "babel-eslint": "^10.0.1",
     "babel-loader": "^8.0.5",
     "css-loader": "^2.1.0",
@@ -51,7 +51,7 @@
     "react-dom": "^16.7.0",
     "storybook": "^1.0.0",
     "style-loader": "^0.23.1",
-    "webpack": "^4.29.0",
+    "webpack": "^5.105.4",
     "webpack-cli": "^3.2.1",
     "webpack-dev-server": "^3.1.14",
     "tui-release-notes": "git+https://github.com/nhn/toast-ui.release-notes.git"
